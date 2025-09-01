@@ -57,8 +57,7 @@ Automatic Speech Recognition (ASR) system fine-tuned on OpenAI's Whisper models 
 
 ## Hugging Face
 
-[![Model on Hugging Face](https://img.shields.io/badge/🤗-Model_on_Hugging_Face-orange)]((https://huggingface.co/Subcold))
-
+[![Model on Hugging Face](https://img.shields.io/badge/🤗-Model_on_Hugging_Face-orange)](https://huggingface.co/Subcold)
 ## ⚙️ Training Configuration
 
 ```python
